@@ -1,0 +1,3 @@
+assets/** -text
+*.webp binary
+*.ttf binary
